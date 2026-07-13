@@ -128,17 +128,62 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/priya-tenac/Quick_blog",
   },
-];
-
-export const achievementStats = [
-  { value: 96, suffix: "+", label: "JEE Main Percentile" },
-  { value: 500, suffix: "+", label: "DSA Problems Solved" },
+  {
+    title: "InterviewHub",
+    period: "2026",
+    description:
+      "An interview preparation platform focused on structured practice, learning flow, and a polished experience for technical interview prep.",
+    tech: ["Next.js", "React", "Tailwind CSS"],
+    features: [
+      "Structured interview prep",
+      "Practice-focused experience",
+      "Responsive UI",
+    ],
+    githubUrl: "https://github.com/priya-tenac/InterviewHub-",
+  },
+  {
+    title: "Real Estate House Price Prediction",
+    period: "2026",
+    description:
+      "A machine learning project focused on predicting house prices using data-driven models and predictive analytics.",
+    tech: ["Python", "Machine Learning", "Scikit-learn"],
+    features: [
+      "Price prediction model",
+      "Data preprocessing",
+      "Regression-based analysis",
+    ],
+    githubUrl: "https://github.com/priya-tenac/Real_State_House_Price_Predication",
+  },
+  {
+    title: "AI-Powered Potato Leaf Disease Detection",
+    period: "2026",
+    description:
+      "A deep learning solution for detecting and classifying potato leaf diseases from images with high accuracy.",
+    tech: ["Python", "TensorFlow", "Deep Learning"],
+    features: [
+      "Image classification",
+      "Disease detection",
+      "Deep learning pipeline",
+    ],
+    githubUrl: "https://github.com/priya-tenac/AI-Powered-Potato-Leaf-Disease-Detection-and-Classification-Using-Deep-Learning",
+  },
+  {
+    title: "CODE REVIEW",
+    period: "2026",
+    description:
+      "A project centered around code review workflows and collaborative software quality improvement.",
+    tech: ["React", "Node.js", "MongoDB"],
+    features: [
+      "Review workflow",
+      "Collaboration focused",
+      "Software quality support",
+    ],
+    githubUrl: "https://github.com/priya-tenac/CODE-REVIEW",
+  },
 ];
 
 export const achievementHighlights = [
-  "NIT Hamirpur",
-  "Software Engineering Intern",
-  "Open Source Contributor",
+  "Amazon ML School 2026 Shortlisted",
 ];
 
 export const codingProfiles = [

@@ -2,52 +2,43 @@
 
 import { motion } from "framer-motion";
 import { Award } from "lucide-react";
-import { achievementHighlights, achievementStats } from "@/data/content";
+import { achievementHighlights } from "@/data/content";
 import SectionHeading from "./SectionHeading";
-import CountUp from "./CountUp";
 
 export default function Achievements() {
+  const achievement = achievementHighlights[0];
+
   return (
     <section id="achievements" className="section-pad relative">
       <div className="mx-auto max-w-5xl px-6">
         <SectionHeading eyebrow="Achievements" title="Milestones so far" />
-
-        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {achievementStats.map((stat, i) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="glass gradient-border flex flex-col items-center justify-center rounded-3xl py-12 text-center"
-            >
-              <span className="font-heading text-5xl font-extrabold text-gradient sm:text-6xl">
-                <CountUp value={stat.value} suffix={stat.suffix} />
-              </span>
-              <span className="mt-3 text-sm uppercase tracking-wide text-white/50">
-                {stat.label}
-              </span>
-            </motion.div>
-          ))}
-        </div>
 
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-8 flex flex-wrap items-center justify-center gap-4"
+          className="mt-10 flex justify-center"
         >
-          {achievementHighlights.map((h) => (
-            <span
-              key={h}
-              className="glass inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium text-white/80"
-            >
-              <Award size={15} className="text-accent" />
-              {h}
-            </span>
-          ))}
+          <div className="glass gradient-border max-w-3xl rounded-[32px] border border-white/10 p-8 shadow-[0_35px_120px_-45px_rgba(255,255,255,0.35)]">
+            <div className="flex items-center gap-4 text-white">
+              <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-accent">
+                <Award size={24} />
+              </span>
+              <div>
+                <p className="text-sm uppercase tracking-[0.3em] text-white/50">
+                  Selected Achievement
+                </p>
+                <h3 className="mt-2 text-3xl font-semibold text-white">
+                  {achievement}
+                </h3>
+              </div>
+            </div>
+
+            <p className="mt-6 max-w-2xl text-sm leading-7 text-white/70">
+              Shortlisted among the top candidates for Amazon ML Summer School 2026. This recognition reflects strong performance in machine learning and data science, and showcases my commitment to advancing AI expertise.
+            </p>
+          </div>
         </motion.div>
       </div>
     </section>
